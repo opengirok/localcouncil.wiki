@@ -1,6 +1,6 @@
 # <기초의원 의정감시 데이터 구축 대작전> 2021
 
-## 필요하니까 모아보자! 대작잔의 시작
+## 필요하니까 모아보자! 대작전의 시작
 
 ![데이터 구축 대작전 웹자보 캡쳐](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FeA9kFd%2Fbtrid63UxVV%2FdkKum88gkoBt1FmoFuOQG1%2Fimg.jpg)
  
@@ -93,7 +93,7 @@
 
 ![img](https://user-images.githubusercontent.com/24791807/212015655-b321a29c-fb38-40ef-832d-0f9391f3bab7.jpg)![photo_2022-11-25_18-01-53](https://user-images.githubusercontent.com/24791807/212016199-f76bb50c-e197-4351-afc9-aaedf0ce34ee.jpg)
 
-** [전국 기초의원 의정감시 데이터 구축 대작전 시민참여단 수상 후기]
+**전국 기초의원 의정감시 데이터 구축 대작전 시민참여단 수상 후기**
 
 > 우선 감사드리며 이번 참여를 통해 참여의 중요성과 함께 정보 수집의 어려움과 중요성을 몸소 경험할 수 있었습니다. 정보 공개는 사람들의 판단과 인식에 많은 영향을 주므로 앞으로도 더 다양한 분야의 정보 공개와 수집 활동이 이어지면 좋겠습니다. 저도 그 활동에 적극 참여할 것입니다. 이번 활동에 참여한 모든 분들 수고 많으셨고 함께 할 수 있어서 뜻 깊었습니다. 감사합니다.  
 -정석완
